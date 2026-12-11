@@ -1,0 +1,323 @@
+
+/* GENERAL */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff5fa;
+    color: #55405c;
+}
+
+.page {
+    display: none;
+    min-height: 100vh;
+}
+
+/* PAGE NAVIGATION */
+
+body:not(:has(.page:target)) #login {
+    display: flex;
+}
+
+.page:target {
+    display: block;
+}
+
+#login:target {
+    display: flex;
+}
+
+
+/* LOGIN */
+
+.login-page {
+    background: linear-gradient(135deg, #ffc9de, #d9c5ff, #ffe2c6);
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    background-color: white;
+    width: 380px;
+    padding: 40px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 5px 20px #b68cae;
+}
+
+.login-box h1 {
+    color: #c05c91;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.login-box h3 {
+    color: #8462a5;
+    margin-top: 20px;
+}
+
+.login-box p {
+    color: #927c95;
+}
+
+.login-box label {
+    display: block;
+    text-align: left;
+    margin-bottom: 5px;
+    color: #76547f;
+}
+
+
+/* BUTTONS */
+
+.cute-btn {
+    background-color: #d66da5;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 25px;
+}
+
+.cute-btn:hover {
+    background-color: #a94c83;
+    color: white;
+}
+
+
+/* NAVBAR */
+
+.cute-nav {
+    background-color: #d98ab5;
+    padding: 15px;
+}
+
+.navbar-brand {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.navbar-brand:hover {
+    color: #ffe2ef;
+}
+
+.nav-link {
+    color: white;
+    margin-left: 12px;
+}
+
+.nav-link:hover {
+    color: #ffe0a8;
+}
+
+
+/* HOME */
+
+.hero {
+    background: linear-gradient(120deg, #ffd5e6, #e5d5ff);
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    color: #a94c83;
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.hero h3 {
+    color: #8060a0;
+    margin: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+
+/* FEATURE CARDS */
+
+.feature-card {
+    background-color: white;
+    padding: 30px 15px;
+    border-radius: 20px;
+    box-shadow: 0 3px 10px #e8c8df;
+    height: 100%;
+}
+
+.feature-card h4 {
+    color: #bb6598;
+}
+
+.feature-card:hover {
+    background-color: #ffe5f0;
+}
+
+
+/* NOVELS */
+
+.page-heading {
+    color: #bb6097;
+    font-weight: bold;
+}
+
+.book-card {
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+    height: 100%;
+    box-shadow: 0 3px 12px #e7c9df;
+}
+
+.book-card h4 {
+    color: #a65388;
+    margin-top: 15px;
+}
+
+.book-card h5 {
+    color: #bd5792;
+    font-weight: bold;
+}
+
+.book-card p {
+    color: #79677e;
+}
+
+.book-cover {
+    height: 180px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 65px;
+}
+
+.pink {
+    background-color: #ffc6dc;
+}
+
+.purple {
+    background-color: #d9c5ff;
+}
+
+.peach {
+    background-color: #ffddc6;
+}
+
+.blue {
+    background-color: #c5e5ff;
+}
+
+.yellow {
+    background-color: #fff0ae;
+}
+
+.green {
+    background-color: #c9edcf;
+}
+
+
+/* ABOUT */
+
+.about-box {
+    background: linear-gradient(135deg, #ffe0ed, #e5d8ff);
+    margin: 70px auto;
+    padding: 60px 30px;
+    max-width: 850px;
+    border-radius: 25px;
+}
+
+.about-box h1 {
+    color: #b14f8d;
+    margin-bottom: 30px;
+}
+
+.about-box h2 {
+    color: #9865ae;
+    margin-top: 35px;
+}
+
+.about-box p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin: 25px;
+}
+
+
+/* CONTACT */
+
+.contact-box {
+    background-color: white;
+    max-width: 500px;
+    margin: 60px auto;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 3px 15px #e6c5dc;
+}
+
+.contact-box h1 {
+    text-align: center;
+    color: #bd6097;
+    margin-bottom: 20px;
+}
+
+.contact-box p {
+    text-align: center;
+}
+
+.contact-box label {
+    color: #875d91;
+    margin-bottom: 5px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #d98ab5;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .login-box {
+        width: 90%;
+        padding: 25px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .navbar-nav {
+        text-align: center;
+    }
+
+    .nav-link {
+        margin-left: 0;
+    }
+
+    .about-box {
+        margin: 30px 15px;
+        padding: 30px 15px;
+    }
+
+    .contact-box {
+        margin: 30px 15px;
+    }
+
+}
+.brand-title{
+    font-size:5rem;
+    margin:0;
+    color: purple;
+    font-style:italic;
+    font-family:Arial,sans-serif;
+}
